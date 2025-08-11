@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "author": {
+    "name": "Awesome YAMAUCHI",
+    "twitter": "@torifukukaiou",
+    "github": "TORIFUKUKaiou"
+  },
+  "version": "1.0",
+  "theme": {
+    "textColor": "#FFD700",
+    "backgroundColor": "#000000",
+    "matchBackgroundColor": "#CC0000",
+    "selection": {
+      "textColor": "#FFFFFF",
+      "backgroundColor": "#CC0000",
+      "matchBackgroundColor": "#FFD700"
+    },
+    "description": {
+      "textColor": "#CCCCCC",
+      "borderColor": "#CC0000",
+      "backgroundColor": "#1A1A1A"
+    }
+  }
+}
